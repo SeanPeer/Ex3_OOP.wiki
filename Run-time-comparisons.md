@@ -49,3 +49,15 @@ class Testing(unittest.TestCase):
     nx_graph .add_nodes_from(nodes)
     nx_graph .add_weighted_edges_from(edges)
 ```
+
+## in java:
+in order to check run time in java, we will use a simple solution. <br />
+simply calculate the time difference between our logic executions.
+```java
+long start = System.currentTimeMillis();
+
+//execute logic in between
+
+long end = System.currentTimeMillis();
+System.out.println("DEBUG: Logic A took " + (end - start) + " MilliSeconds");
+```
