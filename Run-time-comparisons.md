@@ -57,7 +57,10 @@ simply calculate the time difference between our logic executions.
 long start = System.currentTimeMillis();
 
 //execute logic in between
+dw_graph_algorithms graph_ = new DWGraph_Algo();
+String file_path = "./data/G_10_80_0.json";
+System.out.println(graph_.load(file_path));
 
 long end = System.currentTimeMillis();
-System.out.println("DEBUG: Logic A took " + (end - start) + " MilliSeconds");
+System.out.println("DEBUG: Logic execution took " + (end - start) + " MilliSeconds");
 ```
