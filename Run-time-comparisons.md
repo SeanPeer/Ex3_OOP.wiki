@@ -1,5 +1,4 @@
-In order to check run time complexity of certain features,
-
+In order to check run time complexity of certain features, <br />
 we must use unittesting to calculate the run time of a specific test function.
 
 ## in python:
@@ -19,6 +18,10 @@ class Testing(unittest.TestCase):
 ```
 
 ## in networkx:
+to load a graph from json, using networkX, we must read the json file, <br />
+and then fill two lists, nodes and edges. <br />
+where nodes is a list of id's or keys, [0, 1, 2, ... , n] <br />
+and edges is a list of tuples as follows: [(src, dest, w), (src2, dest2, w2), ... , (src_m, dest_m, w_m)]
 ```python
 
 import unittest
