@@ -22,8 +22,3 @@ file_list = [G_10_80_0, G_100_800_0, G_1000_8000_0, G_10000_80000_0, G_20000_160
              G_10_80_2, G_100_800_2, G_1000_8000_2, G_10000_80000_2, G_20000_160000_2, G_30000_240000_2]
 
 ```
-
-## visual comparison
-
-using matplotlib we can show each element's runtime, segmented by files.
-![picture](images/python_SXXm5rVZrW.png)
