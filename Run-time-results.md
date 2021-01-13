@@ -45,12 +45,12 @@ result is an array of time taken to load each file respectively.
 }
 
 ```
-
-![](https://github.com/SeanPeer/Ex3_OOP/blob/main/images/G_10000_80000_0.png)
+![](https://github.com/SeanPeer/Ex3_OOP/blob/main/images/G_10_80_0.png)
+![](https://github.com/SeanPeer/Ex3_OOP/blob/main/images/G_100_800_0.png)
 # Visual graphs:
 
 ![]((https://github.com/SeanPeer/Ex3_OOP/blob/main/images/G_10_80_0.png))
-![]((https://github.com/SeanPeer/Ex3_OOP/blob/main/images/G_100_800_0.png))
+![](())
 ![]((https://github.com/SeanPeer/Ex3_OOP/blob/main/images/G_1000_8000_0.png))
 ![]((https://github.com/SeanPeer/Ex3_OOP/blob/main/images/G_10000_80000_0.png))
 ![]((https://github.com/SeanPeer/Ex3_OOP/blob/main/images/G_20000_160000_0.png))
