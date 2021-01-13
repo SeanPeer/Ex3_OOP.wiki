@@ -46,7 +46,7 @@ result is an array of time taken to load each file respectively.
 
 ```
 
-
+![](https://github.com/SeanPeer/Ex3_OOP/blob/main/images/G_10000_80000_0.png)
 # Visual graphs:
 
 ![]((https://github.com/SeanPeer/Ex3_OOP/blob/main/images/G_10_80_0.png))
