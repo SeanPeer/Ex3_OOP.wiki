@@ -7,11 +7,12 @@ data in the file is split by the following logic:
 - "Algo load"
 - "Algo shortest path"
 - "Algo scc"
+- "Algo scc id"
 - "networkx load"
 - "networkx shortest path"
 - "Java load"
 - "Java shortest path"
-- "Java scc"
+- "Java is Connected"
 ```
 each result line is labeld according to where the test came from. <br/>
 files are traveresed in this order:
