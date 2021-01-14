@@ -30,7 +30,7 @@ each "method of comparison" is traversing all 18 files.<br/>
 result is an array of time taken to load each file respectively.
 
 ## data: 
-![](https://github.com/SeanPeer/Ex3_OOP/blob/main/data/results.png)
+![](https://github.com/SeanPeer/Ex3_OOP/blob/main/images/results.png)
 
 ```python
 
